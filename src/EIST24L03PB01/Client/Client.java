@@ -24,7 +24,6 @@ public class Client {
         return responseEntity.getBody();
     }
 
-    //TODO: Change the url endpoints from loginMicroservice to respective microservice for below methods.
     public String sendTweet(Tweet tweet) {
         headers.setContentType(MediaType.APPLICATION_JSON);
         HttpEntity<Tweet> requestEntity = new HttpEntity<>(tweet, headers);

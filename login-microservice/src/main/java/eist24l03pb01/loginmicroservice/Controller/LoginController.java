@@ -15,7 +15,7 @@ public class LoginController {
             return "Login unsuccessful! Invalid credentials.";
         }
     }
-    //TODO: Move the functionalities to their respective Microservices.
+    
     /*
     @PostMapping(value = "/send")
     public String sendTweet(@RequestBody Tweet tweet) {
